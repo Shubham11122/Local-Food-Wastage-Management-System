@@ -1,6 +1,6 @@
 # 🍽️ Local Food Wastage Management System
 
-# Dashbaord: https://food-waste-management-g2ezjkpyo3sdvgy5jbdere.streamlit.app/
+Dashbaord: https://food-waste-management-g2ezjkpyo3sdvgy5jbdere.streamlit.app/
 
 ## 📌 Project Overview
 
