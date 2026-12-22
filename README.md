@@ -1,5 +1,7 @@
 # 🍽️ Local Food Wastage Management System
 
+# Dashbaord: https://food-waste-management-g2ezjkpyo3sdvgy5jbdere.streamlit.app/
+
 ## 📌 Project Overview
 
 The Local Food Wastage Management System is a data-driven solution designed to reduce food wastage by connecting food providers such as restaurants, grocery stores, supermarkets, and catering services with receivers including NGOs, community centers, and individuals in need.
